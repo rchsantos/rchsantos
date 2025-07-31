@@ -36,8 +36,14 @@ Développeur Full Stack expérimenté avec plus de 7 ans dans le développement 
   🔐 Sécurité JWT, architecture modulaire et scalabilité orientée données.
 
 - **🧬 Ranova**  
-  Application dédiée à l'analyse automatisée de fichiers CSV et à la visualisation de données avec Python (FastAPI + Pandas + Plotly).  
-  Permet aux utilisateurs de charger leurs jeux de données et générer des rapports visuels intuitifs.
+  Développement fullstack de l’application SaaS Ranova :  
+  🔐 Mise en place de règles avancées de validation de mots de passe  
+  💳 Gestion des abonnements et des flux via Stripe  
+  ⭐ Développement et intégration de l’API Google pour la gestion des avis clients  
+  🤖 Implémentation d’une solution d’IA pour automatiser les réponses aux avis et leur publication via l’API Ranova  
+  🌍 Développement de fonctionnalités pour l’automatisation des intégrations OTA (Online Travel Agencies)  
+  ⚡ Participation à l’amélioration et au **scalability** de l’API et de l’application  
+  Stack utilisée : **Next.js, React, FastAPI (Python), AWS**
 
 ---
 
