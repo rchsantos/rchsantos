@@ -12,3 +12,9 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rchsantos&layout=compact&theme=transparent)
 
 ![](https://komarev.com/ghpvc/?username=rchsantos)
+
+## Portfolio
+
+Le portfolio est disponible dans `index.html` et se publie automatiquement avec GitHub Pages via `.github/workflows/deploy-pages.yml`.
+
+Pour l’activer : `Settings` → `Pages` → `Source: GitHub Actions`, puis poussez la branche `main`.
