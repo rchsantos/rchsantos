@@ -24,7 +24,7 @@
     "ctaPrimary": "View my work <span>↘</span>",
     "ctaSecondary": "Start a conversation <span>↗</span>",
     "artLabel": "RICHARDSON SANTOS / ENGINEER",
-    "artImageAlt": "Hand-drawn illustration of a desktop surrounded by PHP, Node.js, TypeScript, React and Drupal logos",
+    "artImageAlt": "Neural network visualization with input layer (data sources), hidden layers (embeddings, RAG, vector search) and output layer (multi-agent, LLM ops), animated tech tags",
     "artCardLabel": "focus",
     "artCardTitle": "architecture<br />&amp; impact"
   },

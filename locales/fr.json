@@ -24,7 +24,7 @@
     "ctaPrimary": "Voir mes projets <span>↘</span>",
     "ctaSecondary": "Démarrer une conversation <span>↗</span>",
     "artLabel": "RICHARDSON SANTOS / ENGINEER",
-    "artImageAlt": "Illustration dessinée d'un desktop entouré des langages PHP, Node.js, TypeScript, React et Drupal",
+    "artImageAlt": "Visualisation d'un réseau de neurones avec couches d'entrée (données), couches cachées (embeddings, RAG, vector search) et sortie (multi-agent, LLM ops), étiquettes techniques animées",
     "artCardLabel": "focus",
     "artCardTitle": "architecture<br />&amp; impact"
   },

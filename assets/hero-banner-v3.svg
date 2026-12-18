@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101318"/>
+      <stop offset="50%" stop-color="#16181f"/>
+      <stop offset="100%" stop-color="#0d1015"/>
+    </linearGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f0b866" stop-opacity="0.12"/>
+      <stop offset="40%" stop-color="#f0b866" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#101318" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTopRight" cx="85%" cy="15%" r="35%">
+      <stop offset="0%" stop-color="#8db8ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#101318" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0b866"/>
+      <stop offset="50%" stop-color="#ffd18a"/>
+      <stop offset="100%" stop-color="#f0b866"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8db8ff"/>
+      <stop offset="100%" stop-color="#5a9cff"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d785ad"/>
+      <stop offset="100%" stop-color="#c06a94"/>
+    </linearGradient>
+    <pattern id="noise" x="0" y="0" width="180" height="180" patternUnits="userSpaceOnUse">
+      <image href="data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E" width="180" height="180"/>
+    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#303842" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+    <path id="flowPath1" d="M 150,400 Q 300,200 500,350 Q 700,500 950,300" fill="none"/>
+    <path id="flowPath2" d="M 100,500 Q 350,350 600,450 Q 850,550 1100,400" fill="none"/>
+    <path id="flowPath3" d="M 200,200 Q 400,150 650,250 Q 900,350 1150,200" fill="none"/>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="innerGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bgGrad)"/>
+  <rect width="1200" height="600" fill="url(#glowCenter)"/>
+  <rect width="1200" height="600" fill="url(#glowTopRight)"/>
+  <rect width="1200" height="600" fill="url(#grid)"/>
+  <rect width="1200" height="600" fill="url(#noise)" opacity="0.02"/>
+  <g stroke="url(#accentGrad)" stroke-width="1.5" opacity="0.15" fill="none">
+    <use href="#flowPath1" stroke-dasharray="10,20"><animate attributeName="stroke-dashoffset" from="0" to="-300" dur="20s" repeatCount="indefinite"/></use>
+    <use href="#flowPath2" stroke-dasharray="15,25" opacity="0.1"><animate attributeName="stroke-dashoffset" from="0" to="-400" dur="25s" repeatCount="indefinite"/></use>
+    <use href="#flowPath3" stroke-dasharray="8,18" opacity="0.08"><animate attributeName="stroke-dashoffset" from="0" to="-350" dur="18s" repeatCount="indefinite"/></use>
+  </g>
+  <g stroke="url(#blueGrad)" stroke-width="1" opacity="0.1" fill="none">
+    <path d="M 800,500 Q 900,300 1100,400" stroke-dasharray="20,30"><animate attributeName="stroke-dashoffset" from="0" to="-500" dur="30s" repeatCount="indefinite"/></path>
+    <path d="M 50,350 Q 250,250 500,300" stroke-dasharray="15,25"><animate attributeName="stroke-dashoffset" from="0" to="-400" dur="22s" repeatCount="indefinite"/></path>
+  </g>
+  <g id="neural-network" transform="translate(600, 280)">
+    <circle r="140" fill="none" stroke="#f0b866" stroke-width="1" opacity="0.15"><animate attributeName="r" values="120;145;120" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.25;0.1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle r="100" fill="none" stroke="#8db8ff" stroke-width="1" opacity="0.1"><animate attributeName="r" values="90;110;90" dur="3.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.05;0.15;0.05" dur="3.5s" repeatCount="indefinite"/></circle>
+    <g id="nodes">
+      <g class="layer-input">
+        <circle cx="-180" cy="-60" r="14" fill="#1e252d" stroke="#f0b866" stroke-width="2" filter="url(#glow)"><animate attributeName="r" values="14;18;14" dur="2s" repeatCount="indefinite" begin="0s"/><animate attributeName="stroke-width" values="2;3;2" dur="2s" repeatCount="indefinite" begin="0s"/></circle>
+        <circle cx="-180" cy="0" r="14" fill="#1e252d" stroke="#8db8ff" stroke-width="2" filter="url(#glow)"><animate attributeName="r" values="14;18;14" dur="2s" repeatCount="indefinite" begin="0.3s"/><animate attributeName="stroke-width" values="2;3;2" dur="2s" repeatCount="indefinite" begin="0.3s"/></circle>
+        <circle cx="-180" cy="60" r="14" fill="#1e252d" stroke="#d785ad" stroke-width="2" filter="url(#glow)"><animate attributeName="r" values="14;18;14" dur="2s" repeatCount="indefinite" begin="0.6s"/><animate attributeName="stroke-width" values="2;3;2" dur="2s" repeatCount="indefinite" begin="0.6s"/></circle>
+      </g>
+      <g class="layer-hidden">
+        <circle cx="-40" cy="-100" r="12" fill="#1e252d" stroke="#f0b866" stroke-width="1.5" opacity="0.8"/><circle cx="-40" cy="-40" r="12" fill="#1e252d" stroke="#8db8ff" stroke-width="1.5" opacity="0.8"/><circle cx="-40" cy="20" r="12" fill="#1e252d" stroke="#d785ad" stroke-width="1.5" opacity="0.8"/><circle cx="-40" cy="80" r="12" fill="#1e252d" stroke="#f0b866" stroke-width="1.5" opacity="0.8"/>
+        <circle cx="40" cy="-100" r="12" fill="#1e252d" stroke="#8db8ff" stroke-width="1.5" opacity="0.8"/><circle cx="40" cy="-40" r="12" fill="#1e252d" stroke="#d785ad" stroke-width="1.5" opacity="0.8"/><circle cx="40" cy="20" r="12" fill="#1e252d" stroke="#f0b866" stroke-width="1.5" opacity="0.8"/><circle cx="40" cy="80" r="12" fill="#1e252d" stroke="#8db8ff" stroke-width="1.5" opacity="0.8"/>
+        <circle cx="120" cy="-100" r="12" fill="#1e252d" stroke="#d785ad" stroke-width="1.5" opacity="0.8"/><circle cx="120" cy="-40" r="12" fill="#1e252d" stroke="#f0b866" stroke-width="1.5" opacity="0.8"/><circle cx="120" cy="20" r="12" fill="#1e252d" stroke="#8db8ff" stroke-width="1.5" opacity="0.8"/><circle cx="120" cy="80" r="12" fill="#1e252d" stroke="#d785ad" stroke-width="1.5" opacity="0.8"/>
+      </g>
+      <g class="layer-output">
+        <circle cx="260" cy="-60" r="14" fill="#1e252d" stroke="#f0b866" stroke-width="2" filter="url(#glow)"><animate attributeName="r" values="14;18;14" dur="2s" repeatCount="indefinite" begin="1.2s"/><animate attributeName="stroke-width" values="2;3;2" dur="2s" repeatCount="indefinite" begin="1.2s"/></circle>
+        <circle cx="260" cy="0" r="14" fill="#1e252d" stroke="#8db8ff" stroke-width="2" filter="url(#glow)"><animate attributeName="r" values="14;18;14" dur="2s" repeatCount="indefinite" begin="1.5s"/><animate attributeName="stroke-width" values="2;3;2" dur="2s" repeatCount="indefinite" begin="1.5s"/></circle>
+        <circle cx="260" cy="60" r="14" fill="#1e252d" stroke="#d785ad" stroke-width="2" filter="url("#glow")"><animate attributeName="r" values="14;18;14" dur="2s" repeatCount="indefinite" begin="1.8s"/><animate attributeName="stroke-width" values="2;3;2" dur="2s" repeatCount="indefinite" begin="1.8s"/></circle>
+      </g>
+    </g>
+    <g stroke="#f0b866" stroke-width="0.8" opacity="0.3" fill="none">
+      <line x1="-166" y1="-60" x2="-52" y2="-100"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="0s"/></line>
+      <line x1="-166" y1="0" x2="-52" y2="-40"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="0.2s"/></line>
+      <line x1="-166" y1="60" x2="-52" y2="20"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="0.4s"/></line>
+    </g>
+    <g stroke="#8db8ff" stroke-width="0.8" opacity="0.3" fill="none">
+      <line x1="-28" y1="-100" x2="52" y2="-100"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="0.5s"/></line>
+      <line x1="-28" y1="-40" x2="52" y2="-40"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="0.7s"/></line>
+      <line x1="-28" y1="20" x2="52" y2="20"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="0.9s"/></line>
+      <line x1="-28" y1="80" x2="52" y2="80"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="1.1s"/></line>
+    </g>
+    <g stroke="#d785ad" stroke-width="0.8" opacity="0.3" fill="none">
+      <line x1="52" y1="-100" x2="132" y2="-100"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="0.8s"/></line>
+      <line x1="52" y1="-40" x2="132" y2="-40"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="1.0s"/></line>
+      <line x1="52" y1="20" x2="132" y2="20"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="1.2s"/></line>
+      <line x1="52" y1="80" x2="132" y2="80"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="1.4s"/></line>
+    </g>
+    <g stroke="#f0b866" stroke-width="0.8" opacity="0.3" fill="none">
+      <line x1="132" y1="-100" x2="246" y2="-60"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="1.3s"/></line>
+      <line x1="132" y1="-40" x2="246" y2="0"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="1.5s"/></line>
+      <line x1="132" y1="20" x2="246" y2="60"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="1.5s" repeatCount="indefinite" begin="1.7s"/></line>
+    </g>
+    <g fill="#f0b866" filter="url(#softGlow)">
+      <circle r="3"><animateMotion dur="3s" repeatCount="indefinite" rotate="auto"><mpath href="#flowPath1"/></animateMotion></circle>
+      <circle r="2" opacity="0.6"><animateMotion dur="4s" repeatCount="indefinite" rotate="auto" begin="1s"><mpath href="#flowPath1"/></animateMotion></circle>
+    </g>
+  </g>
+  <g font-family="'DM Mono', monospace" font-size="11" font-weight="500" fill="#a6adb5" opacity="0.85">
+    <g transform="translate(180, 180)"><rect x="-5" y="-5" width="70" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="30" y="11" text-anchor="middle" fill="#f0b866" font-size="10">RAG</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/></g>
+    <g transform="translate(120, 120)"><rect x="-5" y="-5" width="85" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="37.5" y="11" text-anchor="middle" fill="#8db8ff" font-size="10">Vector DB</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" begin="0.5s"/></g>
+    <g transform="translate(80, 260)"><rect x="-5" y="-5" width="95" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="42.5" y="11" text-anchor="middle" fill="#d785ad" font-size="10">Embeddings</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" begin="1s"/></g>
+    <g transform="translate(100, 380)"><rect x="-5" y="-5" width="75" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="32.5" y="11" text-anchor="middle" fill="#f0b866" font-size="10">Semantic</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" begin="1.5s"/></g>
+    <g transform="translate(980, 180)"><rect x="-5" y="-5" width="90" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="40" y="11" text-anchor="middle" fill="#8db8ff" font-size="10">Multi-Agent</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" begin="0.3s"/></g>
+    <g transform="translate(1020, 260)"><rect x="-5" y="-5" width="70" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="30" y="11" text-anchor="middle" fill="#d785ad" font-size="10">LLM Ops</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" begin="0.8s"/></g>
+    <g transform="translate(980, 340)"><rect x="-5" y="-5" width="95" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="42.5" y="11" text-anchor="middle" fill="#f0b866" font-size="10">Prompt Eng.</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" begin="1.3s"/></g>
+    <g transform="translate(1000, 420)"><rect x="-5" y="-5" width="75" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="32.5" y="11" text-anchor="middle" fill="#8db8ff" font-size="10">FastAPI</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" begin="1.8s"/></g>
+    <g transform="translate(380, 500)"><rect x="-5" y="-5" width="100" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="45" y="11" text-anchor="middle" fill="#f0b866" font-size="10">Python/TypeScript</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" begin="0.7s"/></g>
+    <g transform="translate(700, 500)"><rect x="-5" y="-5" width="75" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="32.5" y="11" text-anchor="middle" fill="#8db8ff" font-size="10">Docker/K8s</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" begin="1.2s"/></g>
+    <g transform="translate(540, 500)"><rect x="-5" y="-5" width="55" height="24" rx="4" fill="#1e252d" stroke="#303842" stroke-width="1"/><text x="22.5" y="11" text-anchor="middle" fill="#d785ad" font-size="10">AWS</text><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" begin="1.7s"/></g>
+  </g>
+  <g stroke="#f0b866" stroke-width="2" fill="none" opacity="0.3">
+    <path d="M 60,60 H 140 M 60,60 V 140" stroke-dasharray="80,200" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="0" to="-280" dur="8s" repeatCount="indefinite"/></path>
+    <path d="M 1140,60 H 1060 M 1140,60 V 140" stroke-dasharray="80,200" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="0" to="-280" dur="8s" repeatCount="indefinite" begin="2s"/></path>
+    <path d="M 60,540 H 140 M 60,540 V 460" stroke-dasharray="80,200" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="0" to="-280" dur="8s" repeatCount="indefinite" begin="4s"/></path>
+    <path d="M 1140,540 H 1060 M 1140,540 V 460" stroke-dasharray="80,200" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="0" to="-280" dur="8s" repeatCount="indefinite" begin="6s"/></path>
+  </g>
+  <g font-family="'DM Mono', monospace" font-size="24" font-weight="500" fill="#f0b866" opacity="0.15">
+    <text x="80" y="120" text-anchor="middle">{</text>
+    <text x="1120" y="120" text-anchor="middle">}</text>
+    <text x="80" y="490" text-anchor="middle">{</text>
+    <text x="1120" y="490" text-anchor="middle">}</text>
+  </g>
+  <g fill="#f0b866" filter="url(#softGlow)">
+    <circle cx="200" cy="150" r="1.5" opacity="0.5"><animate attributeName="cy" values="150;130;150" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;0.7;0.3" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="950" cy="200" r="1" opacity="0.4"><animate attributeName="cy" values="200;185;200" dur="3.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.6;0.2" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="450" r="1.2" opacity="0.4"><animate attributeName="cy" values="450;435;450" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.5;0.2" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="480" r="1" opacity="0.3"><animate attributeName="cy" values="480;465;480" dur="4.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.4;0.15" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="400" cy="100" r="1" opacity="0.3" fill="#8db8ff"><animate attributeName="cy" values="100;90;100" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.5;0.15" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="800" cy="120" r="1" opacity="0.3" fill="#d785ad"><animate attributeName="cy" values="120;110;120" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.5;0.15" dur="4s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="500" fill="#a6adb5" opacity="0.6" text-anchor="middle">
+    <text x="600" y="570" letter-spacing="0.15em">BUILDING INTELLIGENT SYSTEMS</text>
+    <text x="600" y="588" font-size="11" font-weight="400" fill="#f0b866" opacity="0.5" letter-spacing="0.1em">RAG · MULTI-AGENT · LLM OPS · VECTOR SEARCH</text>
+  </g>
+</svg>
