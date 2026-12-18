@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "description": "Portfolio de Richard Santos — développeur web, Drupal & DevOps.",
+    "title": "Richard Santos — Portfolio"
+  },
+  "header": {
+    "brand": "RCHSantos",
+    "brandAriaLabel": "Retour à l'accueil",
+    "menuAriaLabel": "Menu",
+    "navAriaLabel": "Navigation principale",
+    "nav": {
+      "about": "À propos",
+      "work": "Projets",
+      "stack": "Stack",
+      "experience": "Expérience",
+      "contact": "Contact"
+    }
+  },
+  "hero": {
+    "eyebrow": "Senior Software Engineer · Genève",
+    "statusDotAriaLabel": "En ligne",
+    "title": "Je transforme les idées complexes en <em>expériences web claires.</em>",
+    "lede": "Ingénieur logiciel orienté produit, je conçois des plateformes web, des APIs et des produits GenAI robustes avec Python, TypeScript, React, Drupal et DevOps.",
+    "ctaPrimary": "Voir mes projets <span>↘</span>",
+    "ctaSecondary": "Démarrer une conversation <span>↗</span>",
+    "artLabel": "RICHARDSON SANTOS / ENGINEER",
+    "artImageAlt": "Illustration dessinée d'un desktop entouré des langages PHP, Node.js, TypeScript, React et Drupal",
+    "artCardLabel": "focus",
+    "artCardTitle": "architecture<br />&amp; impact"
+  },
+  "stats": {
+    "ariaLabel": "Quelques chiffres",
+    "items": [
+      { "value": "06", "label": "piliers techniques" },
+      { "value": "15+", "label": "ans de curiosité" },
+      { "value": "03", "label": "terrains de jeu" },
+      { "value": "∞", "label": "envie de construire" }
+    ]
+  },
+  "about": {
+    "markerNumber": "01",
+    "markerTitle": "À propos",
+    "kicker": "Une curiosité technique, un sens du concret",
+    "title": "Le code est un outil.<br /><span>La compréhension est la force.</span>",
+    "paragraphs": [
+      "J'aime prendre un problème flou, lui donner une structure et livrer une solution qui tient dans la durée. Mon terrain de jeu va de l'interface front-end aux systèmes qui la font fonctionner.",
+      "Je travaille avec des équipes qui veulent aller vite sans sacrifier la qualité : décisions lisibles, automatisation utile et attention portée à chaque détail."
+    ],
+    "githubLink": "Explorer mon GitHub <span>↗</span>"
+  },
+  "work": {
+    "markerNumber": "02",
+    "markerTitle": "Projets choisis",
+    "kicker": "Ce que je construis",
+    "title": "Des systèmes qui<br /><span>restent utiles.</span>",
+    "note": "Quelques axes de travail qui racontent ma manière de résoudre les problèmes.",
+    "projects": [
+      {
+        "tag": "SYSTEM / 001",
+        "type": "Architecture &amp; performance",
+        "title": "Des fondations qui passent à l'échelle",
+        "description": "Concevoir des architectures web qui restent rapides, maintenables et compréhensibles quand le produit grandit.",
+        "visualCaption": "rendre la complexité lisible",
+        "diagramLabels": ["01", "API", "UI"]
+      },
+      {
+        "tag": "CONTENT / 002",
+        "type": "Web &amp; transmission",
+        "title": "Des expériences qui donnent envie d'apprendre",
+        "description": "Des interfaces éditoriales et des outils qui rendent l'information plus accessible, du premier clic à la dernière line.",
+        "visualCaption": "partager le savoir",
+        "imageAlt": "Illustration d'un environnement de développement"
+      },
+      {
+        "tag": "TOOLING / 003",
+        "type": "DevOps &amp; qualité",
+        "title": "Le chemin le plus court vers le bon résultat",
+        "description": "Outiller les équipes pour livrer plus sereinement : CI/CD, environnements propres et feedback rapide.",
+        "visualCaption": "automatiser sans bruit",
+        "terminalLines": [
+          "rchsantos@local:~$",
+          "ship --with-care",
+          "✓ tests passed",
+          "✓ deploy ready"
+        ]
+      }
+    ]
+  },
+  "stack": {
+    "markerNumber": "03",
+    "markerTitle": "Mon atelier",
+    "kicker": "Technologies &amp; outils",
+    "title": "Une stack choisie<br /><span>pour le travail.</span>",
+    "note": "Pas de collection de logos : chaque technologie répond à un besoin précis.",
+    "rows": [
+      { "number": "01", "category": "Construire", "technologies": "Python · FastAPI · TypeScript · React · Next.js · Drupal" },
+      { "number": "02", "category": "Déployer", "technologies": "AWS · Docker · Kubernetes · CI/CD · GitHub Actions" },
+      { "number": "03", "category": "Explorer", "technologies": "RAG · LLM · NLP · Vector Search · architectures multi-agents" }
+    ]
+  },
+  "experience": {
+    "markerNumber": "04",
+    "markerTitle": "Expérience",
+    "kicker": "Un parcours entre produit et transmission",
+    "title": "Des systèmes réels,<br /><span>des apprentissages utiles.</span>",
+    "note": "Plus de 10 ans à construire, maintenir, expliquer et faire évoluer des plateformes.",
+    "timeline": [
+      { "period": "2025 — aujourd'hui", "role": "Formateur &amp; jury d'évaluation", "company": "Nomades Advanced Technologies", "details": "Python, React, TypeScript" },
+      { "period": "2024 — aujourd'hui", "role": "Full-stack Developer", "company": "Ranova · SaaS AI startup", "details": "automatisation IA, FastAPI, Next.js, AWS" },
+      { "period": "2022 — 2024", "role": "Full-stack Developer", "company": "Swissquote", "details": "Drupal Headless, React, TypeScript, Node.js" },
+      { "period": "Projet personnel", "role": "Plateforme GenAI en développement", "company": "JobAI Platform", "details": "RAG, workflows multi-agents et recherche sémantique" }
+    ]
+  },
+  "contact": {
+    "kicker": "Un projet en tête ?",
+    "title": "Parlons de ce qu'il<br /><em>pourrait devenir.</em>",
+    "email": "rpsantosvix@gmail.com <span>↗</span>",
+    "location": "Genève, Suisse · Disponible pour des missions et collaborations",
+    "socials": [
+      { "name": "GitHub", "url": "https://github.com/rchsantos" },
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/richardsonsantos" }
+    ],
+    "stamp": {
+      "initial": "R",
+      "text": "Let's make<br />something<br />useful."
+    }
+  },
+  "footer": {
+    "copyright": "© <span id=\"year\"></span> Richard Santos",
+    "tagline": "Fait avec curiosité &amp; soin",
+    "backToTop": "Retour en haut ↑"
+  },
+  "langSwitcher": {
+    "ariaLabel": "Changer de langue",
+    "currentLang": "FR",
+    "otherLang": "EN"
+  }
+}

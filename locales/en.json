@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "description": "Richard Santos Portfolio — Web Developer, Drupal & DevOps Engineer.",
+    "title": "Richard Santos — Portfolio"
+  },
+  "header": {
+    "brand": "RCHSantos",
+    "brandAriaLabel": "Back to home",
+    "menuAriaLabel": "Menu",
+    "navAriaLabel": "Main navigation",
+    "nav": {
+      "about": "About",
+      "work": "Work",
+      "stack": "Stack",
+      "experience": "Experience",
+      "contact": "Contact"
+    }
+  },
+  "hero": {
+    "eyebrow": "Senior Software Engineer · Geneva",
+    "statusDotAriaLabel": "Online",
+    "title": "I turn complex ideas into <em>clear web experiences.</em>",
+    "lede": "Product-oriented software engineer building robust web platforms, APIs, and GenAI products with Python, TypeScript, React, Drupal and DevOps.",
+    "ctaPrimary": "View my work <span>↘</span>",
+    "ctaSecondary": "Start a conversation <span>↗</span>",
+    "artLabel": "RICHARDSON SANTOS / ENGINEER",
+    "artImageAlt": "Hand-drawn illustration of a desktop surrounded by PHP, Node.js, TypeScript, React and Drupal logos",
+    "artCardLabel": "focus",
+    "artCardTitle": "architecture<br />&amp; impact"
+  },
+  "stats": {
+    "ariaLabel": "A few numbers",
+    "items": [
+      { "value": "06", "label": "technical pillars" },
+      { "value": "15+", "label": "years of curiosity" },
+      { "value": "03", "label": "playgrounds" },
+      { "value": "∞", "label": "drive to build" }
+    ]
+  },
+  "about": {
+    "markerNumber": "01",
+    "markerTitle": "About",
+    "kicker": "Technical curiosity, practical mindset",
+    "title": "Code is a tool.<br /><span>Understanding is the force.</span>",
+    "paragraphs": [
+      "I love taking a fuzzy problem, giving it structure, and delivering a solution that lasts. My playground spans from the front-end interface to the systems that power it.",
+      "I work with teams that want to move fast without sacrificing quality: readable decisions, useful automation, and attention to every detail."
+    ],
+    "githubLink": "Explore my GitHub <span>↗</span>"
+  },
+  "work": {
+    "markerNumber": "02",
+    "markerTitle": "Selected Work",
+    "kicker": "What I build",
+    "title": "Systems that<br /><span>stay useful.</span>",
+    "note": "A few areas of work that tell the story of how I solve problems.",
+    "projects": [
+      {
+        "tag": "SYSTEM / 001",
+        "type": "Architecture &amp; performance",
+        "title": "Foundations that scale",
+        "description": "Designing web architectures that remain fast, maintainable, and understandable as the product grows.",
+        "visualCaption": "making complexity readable",
+        "diagramLabels": ["01", "API", "UI"]
+      },
+      {
+        "tag": "CONTENT / 002",
+        "type": "Web &amp; transmission",
+        "title": "Experiences that make you want to learn",
+        "description": "Editorial interfaces and tools that make information more accessible, from the first click to the last line.",
+        "visualCaption": "sharing knowledge",
+        "imageAlt": "Illustration of a development environment"
+      },
+      {
+        "tag": "TOOLING / 003",
+        "type": "DevOps &amp; quality",
+        "title": "The shortest path to the right outcome",
+        "description": "Equipping teams to ship with confidence: CI/CD, clean environments, and fast feedback.",
+        "visualCaption": "automating without noise",
+        "terminalLines": [
+          "rchsantos@local:~$",
+          "ship --with-care",
+          "✓ tests passed",
+          "✓ deploy ready"
+        ]
+      }
+    ]
+  },
+  "stack": {
+    "markerNumber": "03",
+    "markerTitle": "My Toolkit",
+    "kicker": "Technologies &amp; tools",
+    "title": "A stack chosen<br /><span>for the job.</span>",
+    "note": "No logo collection: every technology serves a specific purpose.",
+    "rows": [
+      { "number": "01", "category": "Build", "technologies": "Python · FastAPI · TypeScript · React · Next.js · Drupal" },
+      { "number": "02", "category": "Deploy", "technologies": "AWS · Docker · Kubernetes · CI/CD · GitHub Actions" },
+      { "number": "03", "category": "Explore", "technologies": "RAG · LLM · NLP · Vector Search · multi-agent architectures" }
+    ]
+  },
+  "experience": {
+    "markerNumber": "04",
+    "markerTitle": "Experience",
+    "kicker": "A path between product and teaching",
+    "title": "Real systems,<br /><span>useful learnings.</span>",
+    "note": "Over 10 years building, maintaining, explaining, and evolving platforms.",
+    "timeline": [
+      { "period": "2025 — present", "role": "Trainer &amp; Assessment Jury", "company": "Nomades Advanced Technologies", "details": "Python, React, TypeScript" },
+      { "period": "2024 — present", "role": "Full-stack Developer", "company": "Ranova · SaaS AI startup", "details": "AI automation, FastAPI, Next.js, AWS" },
+      { "period": "2022 — 2024", "role": "Full-stack Developer", "company": "Swissquote", "details": "Drupal Headless, React, TypeScript, Node.js" },
+      { "period": "Personal project", "role": "GenAI Platform in development", "company": "JobAI Platform", "details": "RAG, multi-agent workflows & semantic search" }
+    ]
+  },
+  "contact": {
+    "kicker": "Got a project in mind?",
+    "title": "Let's talk about what<br /><em>it could become.</em>",
+    "email": "rpsantosvix@gmail.com <span>↗</span>",
+    "location": "Geneva, Switzerland · Available for freelance & collaborations",
+    "socials": [
+      { "name": "GitHub", "url": "https://github.com/rchsantos" },
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/richardsonsantos" }
+    ],
+    "stamp": {
+      "initial": "R",
+      "text": "Let's make<br />something<br />useful."
+    }
+  },
+  "footer": {
+    "copyright": "© <span id=\"year\"></span> Richard Santos",
+    "tagline": "Built with curiosity &amp; care",
+    "backToTop": "Back to top ↑"
+  },
+  "langSwitcher": {
+    "ariaLabel": "Switch language",
+    "currentLang": "EN",
+    "otherLang": "FR"
+  }
+}
