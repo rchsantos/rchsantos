@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" id="logo-horizontal">
+  <!-- Symbol: The "R" mark -->
+  <g id="logo-symbol">
+    <rect x="0" y="0" width="56" height="56" rx="8" fill="#f0b866"/>
+    <text x="28" y="40" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="36" fill="#101318" text-anchor="middle" letter-spacing="-0.03em">R</text>
+  </g>
+
+  <!-- Wordmark -->
+  <g id="logo-wordmark" transform="translate(72, 0)">
+    <text x="0" y="28" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="28" fill="#f0eee8" letter-spacing="-0.02em">CH</text>
+    <text x="42" y="28" font-family="Space Grotesk, sans-serif" font-weight="400" font-size="28" fill="#f0eee8" letter-spacing="-0.01em">Santos</text>
+  </g>
+
+  <!-- Accent line -->
+  <line x1="72" y1="36" x2="240" y2="36" stroke="#f0b866" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+</svg>
